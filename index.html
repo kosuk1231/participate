@@ -866,10 +866,9 @@ async function renderFinalPublic(view){
   if(!res.length){ view.innerHTML=`<div class="card pad center"><h2>결과를 준비 중입니다</h2><p class="muted">잠시 후 다시 확인해 주세요.</p><button class="btn ghost" onclick="go('')">처음으로</button></div>`; return; }
   setTimeout(()=>fillTurnout("finalTurnout",turnoutLine),0);
   view.innerHTML=`<div class="eyebrow">최종 결과</div><h1>선정된 제안</h1><div id="finalTurnout" class="badge" style="margin:4px 0 6px"></div>
-    <p class="lead">참여위원회 1차 심사 점수(50점)와 회원 온라인투표 점수(50점)를 합산한 최종 결과입니다. 미선정 제안에는 참여상이 지급됩니다.</p>
+    <p class="lead">참여위원회 1차 심사와 회원 온라인투표 결과를 합산해 선정한 최종 결과입니다. 미선정 제안에는 참여상이 지급됩니다.</p>
     <div class="grid" style="margin:22px 0">${res.map(x=>`<div class="rankcard ${x.순위<=3?'r'+x.순위:'rx'}"><div class="no">${esc(x.시상)}</div>
-      <div><span class="chipf">${esc(x.제안분야)}</span> <b style="font-size:17px">${esc(x.제안사업명)}</b><div class="hint" style="margin:2px 0 0">${esc(x.한줄소개||"")}</div></div>
-      <div class="score"><b>${x.최종점수}</b><div class="hint" style="margin:0">최종점수</div></div></div>`).join("")}</div>
+      <div><span class="chipf">${esc(x.제안분야)}</span> <b style="font-size:17px">${esc(x.제안사업명)}</b><div class="hint" style="margin:2px 0 0">${esc(x.한줄소개||"")}</div></div></div>`).join("")}</div>
     <button class="btn ghost" onclick="go('')">처음으로</button>`;
 }
 
