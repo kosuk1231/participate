@@ -218,16 +218,16 @@
 <script>
 /* ================= 설정 ================= */
 const CONFIG = {
-  GAS_URL: "https://script.google.com/macros/s/AKfycbwA_sVU_qRBUM16f-DiQBwM8_WiPhVtMZ054sS7gtU93x0mF3Wht0HAqYhKSWspJAx6/exec",   // 배포한 Apps Script 웹앱 URL(…/exec) — 접수·심사·관리자
+  GAS_URL: "여기에_APPS_SCRIPT_웹앱_URL_붙여넣기",   // 배포한 Apps Script 웹앱 URL(…/exec) — 접수·심사·관리자
   // 회원투표 전용 Supabase (동시접속 대응). 비우면 투표도 Apps Script('투표' 시트)로 처리됩니다.
-  SUPABASE_URL: "https://zqahtvrbluyejydkyame.supabase.co",        // 예: https://zqahtvrbluyejydkyamex.supabase.co
-  SUPABASE_ANON_KEY: "sb_publishable_X9pJF43rIOjt3tJvp4sCiA_jPevNSW-",   // anon(public) 키만! service_role 키는 절대 넣지 마세요
+  SUPABASE_URL: "",        // 예: https://xxxx.supabase.co
+  SUPABASE_ANON_KEY: "",   // anon(public) 키만! service_role 키는 절대 넣지 마세요
   NOTICE_URL: "",   // 공고문 보기 링크(비우면 버튼 숨김)
   DOC_URL: "",      // 공문 다운로드 링크(비우면 버튼 숨김)
   PERIOD: "2026. 10. 12.(월) ~ 11. 4.(수) 오후 2시",
   CONTACT: "회원조직팀 고석우 과장 02-786-2962 · kosuk1231@sasw.or.kr",
   SCHEDULE: [["홍보 및 공모 접수","10. 12.(월) ~ 11. 4.(수) 14:00"],["1차 심사(참여위원회)","11. 6.(금) 상임위워크숍"],["1차 심사 결과 발표","11. 18.(수)"],["회원 온라인투표","11. 18.(수) ~ 25.(수)"],["최종 결과 발표","11. 27.(금)"]],
-  PRIZES: [["1위","50만원"],["2위","40만원"],["3위","30만원"],["장려상 1건","20만원"],["참여상","1만원 모바일 기프티콘(미선정 제안)"]],
+  PRIZES: [["1위","50만원"],["2위","40만원"],["3위","30만원"],["장려상 1건","10만원"],["참여상","1만원 모바일 기프티콘(미선정 제안)"]],
 };
 // 1차 심사기준(사업계획서): 위원별 50점 만점, 항목별 5단계 배점
 const CRITERIA=[
